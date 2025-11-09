@@ -1,0 +1,28 @@
+## SAFETY CHECKS FOR SOLO
+
+## CHECKS
+1. Seat - 5 pins in seat  
+2. Harness - Secure, apron fitted  
+3. Oxygen hose - Secured  
+4. Intercom leads - Secured  
+5. Command Ejection - CFF (Outboard)  
+6. Oxygen Green lever - OFF  
+7. Fuel Pumps - ARM  
+8. All Switches - OFF & Guarded  
+9. Map & Checklist Containers - Closed  
+10. Emergency Headset - Secured  
+11. CB Panels - All CBs IN  
+12. Utility Lights - Secured  
+13. Air Distribution Lever - Defog  
+14. Loose Articles - None  
+15. RMM - Inserted  
+16. MRS - Door Closed  
+
+## NOTES
+- None
+
+## CAUTIONS
+- None
+
+## CONVERSATION
+- None

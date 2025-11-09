@@ -1,0 +1,457 @@
+[
+    {
+        "Q.No": 1,
+        "Question": "The engine is mounted with its axis angled and ___ from aircraft fore and aft axis to reduce the effect.",
+        "Answer": "2° right, 2° down"
+    },
+    {
+        "Q.No": 2,
+        "Question": "(a) Max T\/O Weight (b) Max Landing Weight ________",
+        "Answer": "(a) 2350 Kg, (b) 2350 Kg"
+    },
+    {
+        "Q.No": 3,
+        "Question": "The propeller rotates  _____ as viewed from the cockpit.",
+        "Answer": "Clockwise (from cockpit)"
+    },
+    {
+        "Q.No": 4,
+        "Question": "The minimum voltage for internal start is ___ V.",
+        "Answer": "23 V"
+    },
+    {
+        "Q.No": 5,
+        "Question": "The maximum ITT during start is ___ °C ( ______ °C for 2 sec), ________ °C during cruise and _______ °C climb.",
+        "Answer": "925 °C, 925 - 1090, 740 °C, 765 °C"
+    },
+    {
+        "Q.No": 6,
+        "Question": "Oil pressure range at T\/O is ___ psi.",
+        "Answer": "75 - 95"
+    },
+    {
+        "Q.No": 7,
+        "Question": "Maximum limit of the engine torque is ___________",
+        "Answer": "49.7 ± 0.5 psi "
+    },
+    {
+        "Q.No": 8,
+        "Question": "What is the reduction in torque with the following: (a) Cool ON (b) Heat ON (c) Inertial Separator",
+        "Answer": "(a) 0.1, (b) 0.4 (c) 3.3"
+    },
+    {
+        "Q.No": 9,
+        "Question": "Maximum NG is ___ % and Max governed NG is ___ %. Upto ___ % is permitted for 2 sec.",
+        "Answer": "101.5, 98.5, 102.6"
+    },
+    {
+        "Q.No": 10,
+        "Question": "Max speed for operation of LG and Flaps is ___.",
+        "Answer": "150 KIAS"
+    },
+    {
+        "Q.No": 11,
+        "Question": "The G Limits for the clean aircraft are ___ G to ___ G. Warning comes on at ___ G and ___ G.",
+        "Answer": "-3.5g to +7g, Warning  -2.5g and +6g"
+    },
+    {
+        "Q.No": 12,
+        "Question": "The minimum speed for ejection is ___ KIAS, while the recommended speed for ejection is ___ KIAS.",
+        "Answer": "60 KIAS (min), 200 - 250 KIAS "
+    },
+    {
+        "Q.No": 13,
+        "Question": "Crosswind limits of the aircraft: (a) Take-off (b) Landing (c) Canopy operation",
+        "Answer": "35 kts, 30 kts, 43 kts"
+    },
+    {
+        "Q.No": 14,
+        "Question": "Turbulence penetration speed is ___ .",
+        "Answer": "150 KIAS"
+    },
+    {
+        "Q.No": 15,
+        "Question": "The best endurance can be achieved at ___  Torque.",
+        "Answer": 17
+    },
+    {
+        "Q.No": 16,
+        "Question": "The speed for best glide in clean configuration is ___ and for LG and Flaps down is ______KIAS.",
+        "Answer": "120 KIAS, 110 KIAS"
+    },
+    {
+        "Q.No": 17,
+        "Question": "The basic stalling speed of the aircraft: (a) Clean ac (b) Flaps to T\/O (c) Landing configuration",
+        "Answer": "75, 72, 68"
+    },
+    {
+        "Q.No": 18,
+        "Question": "Stall warning comes on approximately ___ kts before the stall.",
+        "Answer": 10
+    },
+    {
+        "Q.No": 19,
+        "Question": "The max roll rate of ___ is obtained at ___ KIAS.",
+        "Answer": "130°\/S, 150 KIAS"
+    },
+    {
+        "Q.No": 20,
+        "Question": "Time limitations for: (a) Inverted flight (b) Vertically up (c) Vertically down (d) Vertically down (idle power) (e) Knife Edge",
+        "Answer": "30, 15, 3, 20, 10"
+    },
+    {
+        "Q.No": 21,
+        "Question": "The aircraft can be flown up to max speed of  ___ KIAS \/ ___ Mach.",
+        "Answer": "300 \/ M 0.6"
+    },
+    {
+        "Q.No": 22,
+        "Question": "The flaps selections and the corresponding deflection of the flaps are ___, _____ and ___.",
+        "Answer": "up - 0°, T\/O - 23°, LDG - 50°"
+    },
+    {
+        "Q.No": 23,
+        "Question": "STARTER Red caption comes on when STARTER operates for ___.",
+        "Answer": "60 Seconds"
+    },
+    {
+        "Q.No": 24,
+        "Question": "Max number of starter motor cycles permitted is ___. After that ___ minutes cooling time must be given.",
+        "Answer": "3, 30 minutes"
+    },
+    {
+        "Q.No": 25,
+        "Question": "Min Oil Pressure at idle is ___ . At NG>85%, the normal range of Oil Pressure is ___ psi.",
+        "Answer": "40 psi, 75 - 95 psi"
+    },
+    {
+        "Q.No": 26,
+        "Question": "Total internal fuel capacity is ___ lbs. The usable fuel is ___ lbs. The Fuel Low caution at ___ lbs in each tank.",
+        "Answer": "956 lbs, 917 lbs, 60 lbs"
+    },
+    {
+        "Q.No": 27,
+        "Question": "Max Propeller RPM (Np) is ___, Max transient Np is ___.",
+        "Answer": "2000, 2205"
+    },
+    {
+        "Q.No": 28,
+        "Question": "The G limits with Flaps extended is ___.",
+        "Answer": "0g to +2g"
+    },
+    {
+        "Q.No": 29,
+        "Question": "Enumerate the three conditions for LG up warning. Which of these can be silenced?",
+        "Answer": "(a) Throttle idle, Speed<130 KIAS, LG GR not down; (b) Flaps to LDG but LDG GR not down; (c) Flaps T\/O but LG not down. (a silenced)"
+    },
+    {
+        "Q.No": 30,
+        "Question": "With Emergency Fuel Control ON, ___ and ___ are controlled.",
+        "Answer": "NG, Torque"
+    },
+    {
+        "Q.No": 31,
+        "Question": "The LG position indicator would indicate ___ when LG have been operated on emergency.",
+        "Answer": "3 greens, 2 reds"
+    },
+    {
+        "Q.No": 32,
+        "Question": "Max permitted fuel asymmetry is ___  fraction of tank. If imbalance is more than ½ tank, increase approach speed by ___.",
+        "Answer": "¼, 10 KIAS"
+    },
+    {
+        "Q.No": 33,
+        "Question": "Do not use full power at Oil Temp < ___.",
+        "Answer": "55°C"
+    },
+    {
+        "Q.No": 34,
+        "Question": "Reduce the electrical load to < ___ A before an airstart.",
+        "Answer": "60 A"
+    },
+    {
+        "Q.No": 35,
+        "Question": "If Oil Pressure indication is in amber, use Torque < ___ and land ASAP.",
+        "Answer": 30
+    },
+    {
+        "Q.No": 36,
+        "Question": "In case of flapless landing, the landing roll increases by __%.",
+        "Answer": 0.4
+    },
+    {
+        "Q.No": 37,
+        "Question": "The Firewall shut off valve isolates ___, _____ and ___.",
+        "Answer": "Fuel Control Unit, Hydraulic ECS"
+    },
+    {
+        "Q.No": 38,
+        "Question": "If Oil Pressure does not rise within ___ sec during start, select OFF.",
+        "Answer": "5, Throttle"
+    },
+    {
+        "Q.No": 39,
+        "Question": "In case of an Engine Surge, increase speed to ___ if possible.",
+        "Answer": "150 KIAS"
+    },
+    {
+        "Q.No": 40,
+        "Question": "If electrical load is < 50 A, a charged battery would last for ___.",
+        "Answer": "30 minutes"
+    },
+    {
+        "Q.No": 41,
+        "Question": "Windmilling RPM of ___% should be there for an airstart.",
+        "Answer": 12
+    },
+    {
+        "Q.No": 42,
+        "Question": "A successful relight would be indicated by NG ____ and ITT ___.",
+        "Answer": 0.52
+    },
+    {
+        "Q.No": 43,
+        "Question": "Emergency Oxygen would supply O₂ for ___ min.",
+        "Answer": "10 minutes"
+    },
+    {
+        "Q.No": 44,
+        "Question": "If the front seat occupant needs to operate the MOR handle after a command ejection, he must first pull the _____.",
+        "Answer": "Seat firing handle"
+    },
+    {
+        "Q.No": 45,
+        "Question": "The Minimum airspeed for airstart above 15,000 ft is ___ KIAS.",
+        "Answer": "120 KIAS"
+    },
+    {
+        "Q.No": 46,
+        "Question": "Red GEN BUS caption comes ON at voltage  ___.",
+        "Answer": "<14 V"
+    },
+    {
+        "Q.No": 47,
+        "Question": "CHK ATT warning implies ____________________________.",
+        "Answer": "5° variation of attiude for 3 seconds in SFD and PFD."
+    },
+    {
+        "Q.No": 48,
+        "Question": "CMPR INOP warning on PFD implies ___ comparison invalid.",
+        "Answer": "PFD, Comparision inoperative between SFD and PFD"
+    },
+    {
+        "Q.No": 49,
+        "Question": "Max threshold speed above which a planned ejection is mandatory is ___.",
+        "Answer": "130 KIAS"
+    },
+    {
+        "Q.No": 50,
+        "Question": "Fire Shut-off Valve is located on ___ console in _________ (front\/rear\/both) cockpits.",
+        "Answer": "Left, Front"
+    },
+    {
+        "Q.No": 51,
+        "Question": "Loads on Emergency Busbar are ___ , ________and ___.",
+        "Answer": "VHF, Standby, Intercom, and SFD"
+    },
+    {
+        "Q.No": 52,
+        "Question": "The basic stalling speed of the ac is: (a) Clean ac (b) Flaps to T\/O (c) Landing Configuration",
+        "Answer": "(a) 75 kts, (b) 72 kts, (c) 68 kts"
+    },
+    {
+        "Q.No": 53,
+        "Question": "(a) Max T\/O Weight (b) Max Ldg Weight",
+        "Answer": "2350 Kg (both)"
+    },
+    {
+        "Q.No": 54,
+        "Question": "The propeller rotates _____as viewed from the cockpit.",
+        "Answer": "Clockwise"
+    },
+    {
+        "Q.No": 55,
+        "Question": "The minimum voltage for internal start is ___ V.",
+        "Answer": 23
+    },
+    {
+        "Q.No": 56,
+        "Question": "The maximum ITT during start is ___ °C. ( _____ °C for 2 sec), _______ °C during Cruise  and ___ °C during climb.",
+        "Answer": "925 °C , 925 - 1090, 740 °C, 765 °C."
+    },
+    {
+        "Q.No": 57,
+        "Question": "Oil pressure range at T\/O is ___ psi.",
+        "Answer": "15 - 95"
+    },
+    {
+        "Q.No": 58,
+        "Question": "Maximum limit of the engine torque is ___ %",
+        "Answer": "49.7 ± 0.5 psi "
+    },
+    {
+        "Q.No": 59,
+        "Question": "STARTER Red Caption comes on when STARTER operates for ___.",
+        "Answer": "60 seconds"
+    },
+    {
+        "Q.No": 60,
+        "Question": "Maximum NG is ___ % and Max governed NG is ___ %. Upto ___ % is permitted for 2 sec.",
+        "Answer": "101.5, 98.5, 102.6"
+    },
+    {
+        "Q.No": 61,
+        "Question": "Max speed for operation of LG and Flaps is ___ KIAS.",
+        "Answer": "150 KIAS"
+    },
+    {
+        "Q.No": 62,
+        "Question": "The G Limits for clean ac are ___ G to ___ G. The warnings comes on at ___ G and ___.",
+        "Answer": "-3.5g to +7g, Warning at -2.5g to +6g"
+    },
+    {
+        "Q.No": 63,
+        "Question": "The min speed for ejection is ___ KIAS, while the recommended speed for ejection is ___ KIAS.",
+        "Answer": "60 KIAS, 200 - 250 KIAS"
+    },
+    {
+        "Q.No": 64,
+        "Question": "Crosswind limits: (a) Take off (b) Landing (c) Canopy operation",
+        "Answer": "35 kts, 30 kts, 43 kts"
+    },
+    {
+        "Q.No": 65,
+        "Question": "Turbulence speed is ___ .",
+        "Answer": "150 KIAS"
+    },
+    {
+        "Q.No": 66,
+        "Question": "The best endurance can be achieved at ___ % Torque.",
+        "Answer": 17
+    },
+    {
+        "Q.No": 67,
+        "Question": " Speed forthe best range is ______ KIAS.",
+        "Answer": 205
+    },
+    {
+        "Q.No": 68,
+        "Question": "The speed for best glide in clean config is ___ and for LG and Flaps down is ___ KIAS.",
+        "Answer": "120, 110"
+    },
+    {
+        "Q.No": 69,
+        "Question": "The engine is mounted with its axis angled ___ and ___ from aircraft fore and aft axis to reduce the _____ effect.",
+        "Answer": "2° down, 2° right, yaw"
+    },
+    {
+        "Q.No": 70,
+        "Question": "Stall warning comes on approximately ___ kts before the stall.",
+        "Answer": "10 kts"
+    },
+    {
+        "Q.No": 71,
+        "Question": "The max roll rate of ___ is obtained at ___ KIAS.",
+        "Answer": "130°\/s at 150 KIAS"
+    },
+    {
+        "Q.No": 72,
+        "Question": "Time Limitations: (a) Inverted flight (b) Vertically up (c) Vertically down (idle power) (d) Knife edge",
+        "Answer": "30 seconds, 15 seconds, 20 seconds, 10 seconds"
+    },
+    {
+        "Q.No": 73,
+        "Question": "The ac can be flown up to max speed of ___ KIAS \/ Mach ___.",
+        "Answer": "300 KIAS \/ M 0.6"
+    },
+    {
+        "Q.No": 74,
+        "Question": "The flaps selections and the corresponding deflection of the flaps are ______, ________, and _______.",
+        "Answer": "Up - 0°, T\/O: 23°, LDG: 50°"
+    },
+    {
+        "Q.No": 75,
+        "Question": " What is the reduction in torque with the followingi: (a) Cool ON (b) Heat ON (c) Inertial Separator",
+        "Answer": "(a) 0.1 (b) 0.4, (c) 3.3"
+    },
+    {
+        "Q.No": 76,
+        "Question": "Max number of starter motor cycles permitted is ___. After that ___ minutes of cooling time must be given.",
+        "Answer": "3 cycles, 30 minutes cooling"
+    },
+    {
+        "Q.No": 77,
+        "Question": "The Firewall shut off valve isolates ___, _______ and ___.",
+        "Answer": "Fuel Control Unit, Hydraulic, ECS"
+    },
+    {
+        "Q.No": 78,
+        "Question": "Wind milling RPM of ___ % should be there for an airstart.",
+        "Answer": 12
+    },
+    {
+        "Q.No": 79,
+        "Question": "If Oil Pressure does not rise within ___ sec during start, select _____ OFF.",
+        "Answer": "5 sec, Throttle"
+    },
+    {
+        "Q.No": 80,
+        "Question": "Do not use full power at Oil Temp < ___.",
+        "Answer": "55 °C"
+    },
+    {
+        "Q.No": 81,
+        "Question": "Reduce the electrical load to < ___ A before an airstart.",
+        "Answer": "60 A"
+    },
+    {
+        "Q.No": 82,
+        "Question": "If Oil pressure indication is in amber, use Torque < ___ and land ASAP.",
+        "Answer": 30
+    },
+    {
+        "Q.No": 83,
+        "Question": "Max permitted fuel asymmetry is ___ fraction of tank. If the imbalance is more than ½ tank, increase approach speed by ___.",
+        "Answer": "¼, +10 KIAS"
+    },
+    {
+        "Q.No": 84,
+        "Question": "Minimum airspeed for airstart above 15000 ft is ___ .",
+        "Answer": "120 KIAS"
+    },
+    {
+        "Q.No": 85,
+        "Question": "The LG position indicator would indicate ___ when operated on emergency.",
+        "Answer": "3 greens, 2 reds"
+    },
+    {
+        "Q.No": 86,
+        "Question": "In case of Engine Surge, increase speed to ___ if possible.",
+        "Answer": "> 150 KIAS"
+    },
+    {
+        "Q.No": 87,
+        "Question": "If electrical load is < 50 A, charged battery would last for ___.",
+        "Answer": "30 minutes"
+    },
+    {
+        "Q.No": 88,
+        "Question": "In case of flapless landing, landing roll increases by __%.",
+        "Answer": 40
+    },
+    {
+        "Q.No": 89,
+        "Question": "Loads on Emergency Busbar are ___, _____ and ___.",
+        "Answer": "SFD, intercom, VHF"
+    },
+    {
+        "Q.No": 90,
+        "Question": "Loads on Emergency Busbar are ___, _____ and ___.",
+        "Answer": 10
+    },
+    {
+        "Q.No": 91,
+        "Question": "If front seat occupant needs to operate MOR handle after a command ejection, he must pull the ___ first.",
+        "Answer": "Seat Firing Handle"
+    }
+]

@@ -1,0 +1,27 @@
+# AFTER LANDING CHECKS
+
+## CHECKS
+1. Parking brake - Drill carried out
+2. Seat firing handle - Pins in, seats safe
+3. Flaps - UP, indicated up, FLAPS UP caption OFF
+4. Airbrakes - IN, caption OFF
+5. ANTI-ICE probes - OFF, caption ON (RESET CAUTION)
+6. Landing light - OFF
+7. ATC transponder - Standby
+8. Strobe - OFF
+9. ARCDU - VHF1 to CH 19
+
+## NOTES
+- Clear off runway and stop on PTT before checks.
+- Seat firing handle callouts:
+  - Instructor: "My pin in, my seat safe"
+  - Pilot: "My pin in, my seat safe. Both seats safe"
+- RT call: "501 Taxi dispersal North/South" (acknowledge the cell & taxi).
+
+## CAUTIONS
+None
+
+## CONVERSATION
+1. [Instructor -> Pilot]: "My pin in, my seat safe"
+2. [Pilot -> Instructor]: "My pin in, my seat safe. Both seats safe"
+3. [Pilot -> ATC]: "501 Taxi dispersal North/South"

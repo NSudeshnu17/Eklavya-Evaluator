@@ -1,0 +1,29 @@
+# EJECTION SEAT CHECKS
+
+## CHECKS
+1. Seat firing handle - Safety pin in seat
+2. Ejection gun gas initiator - Quick release pin and spring loaded latch correctly engaged
+3. Drogue withdrawal line - Piston secure, drogue line connected
+4. Top latch - Flushed
+5. Drogue gun trip rod - Connected
+6. Emergency oxygen - Contents sufficient
+7. PSP lowering line - Connector correctly installed
+8. EO handle - Not pulled
+9. Go forward lever - Unlocked
+10. Leg restraint lines - Secured to cockpit floor
+11. MOR handle - Not pulled, connecting rod undamaged
+12. Main oxygen quick disconnect - Connected
+13. BTRU trip rod - Connected
+14. Harness - All attachments secure
+15. Single handed release - Correctly routed & strap connected
+16. 4-pin servicing streamer - Removed and stowed
+17. Command ejection lever - INBOARD
+
+## NOTES
+- Command ejection lever must be kept OUTBOARD for SOLO.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+None

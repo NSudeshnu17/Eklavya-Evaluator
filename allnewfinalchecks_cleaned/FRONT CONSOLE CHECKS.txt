@@ -1,0 +1,26 @@
+# FRONT CONSOLE CHECKS
+
+## CHECKS
+1. Clock - Start, Stop, Reset, serviceable, time is set
+2. Undercarriage - Lever down, 3 greens
+3. Emergency UNDERCARRIAGE handle - Not pulled, thread unbroken
+4. Emergency ALL JTSN - Guarded, thread unbroken
+5. GPS - Condition sat
+6. SFD - Condition sat, Attitude Initialisation ON/complete
+7. PFD - Condition sat
+8. EID - Condition sat, 6 cautions & 2 alerts
+9. Fuel qty - ____lbs, corresponds with analogue, imbalance within limits, Fuel RESET press
+10. ELT - ARMED, LED off
+11. Parking brakes - On, Brake LH/ RH Caption On
+12. Standby mag compass - Condition sat
+
+## NOTES
+- "Attitude Initialisation ON/complete" belongs to SFD check.
+- "No failure caption of EID" applies to EID check.
+
+## CAUTIONS
+A single EDCU failure will have no effect on information displayed, but a second
+failure could result in total failure of all indicators on both front and rear EIDs.
+
+## CONVERSATION
+None

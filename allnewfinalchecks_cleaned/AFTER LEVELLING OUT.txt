@@ -1,0 +1,18 @@
+# AFTER LEVELLING OUT
+
+## CHECKS
+1. Alt Alert - Set to 4500 (lower) / 10000 ft (upper sector)
+2. EID - All green
+3. Fuel contents - Sufficient, imbalance within limits
+4. Point of orientation - Call Out
+
+## NOTES
+- Give Sector Established Call as follows.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+1. [Pilot -> ATC]: "501 Established Sector 4 Inner Lower, 8000 ft"
+2. [ATC -> Pilot]: "501 Homing _________ NM"
+3. [Pilot -> ATC]: "___/___ Nm 501"

@@ -1,0 +1,31 @@
+# CHECKS BEFORE TAXI
+
+## CHECKS
+1. Harness Unlocked and Visor Down
+2. No ac taxying ahead of us, taxy path clear
+3. Permission to Taxi
+4. Check HDG BUG to runway in use, QNH 1016 on both SFD & PFD
+5. Set SQUAWK __ on transponder.
+6. Chokes - Wave off
+7. Thumbs up from ground crew, select NWS on (NLG STEER CAPTION ON)
+8. Holding on Toe brakes, parking brakes off, Brake LH/RH caption ON. Ac not moving-fwd. 
+   'mv brakes serviceable, positive feel, you have the controls, pls check your brakes"
+
+## NOTES
+- Instrument checks are to be carried out in turn after clearing dispersal while taxiing towards Aircraft Inspection Point.
+- Request taxi clearance:    
+- Instructor repeats brake check and confirms.  
+- Aircraft should only move forward when checking brakes.  
+- Ensure sufficient momentum before throttling back to idle.
+
+## CAUTIONS
+- On the ground, stabilised propeller speeds (NP) between 1200 and 1700 RPM are prohibited.
+- Do not taxi without explicit ATC clearance.
+- Ensure NWS engaged only after thumbs up from ground crew.
+
+## CONVERSATION
+1. [Pilot -> ATC]: "501 TAXY NORTH/SOUTH"
+2. [ATC -> Pilot]: "501 CLEAR TAXY 10L, 1016, SQUAWK 5200"
+3. [Pilot -> ATC]: "10L, 1016, 5200, 501"
+4. [Pilot -> Instructor]: "Brakes serviceable, +ve feel, you have the controls, please check your brakes"
+5. [Instructor -> Pilot]: "Brakes serviceable"

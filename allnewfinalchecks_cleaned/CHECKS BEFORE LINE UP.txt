@@ -1,0 +1,22 @@
+# CHECKS BEFORE LINE UP
+
+## CHECKS
+1. LDG light 		Off, Will select ON after Line-Up 
+2. ATC Transponder 	ALT mode 
+3. HDG BUG 		Sector outer radial (for North)/inner radial (for South) 
+4. NLG steer 		Caption off 
+5. Strobe Light 		ON
+
+## NOTES
+- For strong crosswinds NWS ON; check NLG STEER caption on.
+
+## CAUTIONS
+- Ensure landing/take-off path is clear before line-up.
+- Confirm NLG steer caption is OFF before entering runway.
+- No ac on base leg & finals. No ac has given call for downwind or low key
+
+## CONVERSATION
+1. [Pilot -> ATC]: "501 Line-Up, Sector 4 Inner Lower"
+2. [ATC -> Pilot]: "501 Line-Up, Winds 2 O'clock 10 Kts"
+3. [Pilot -> ATC]: "2 O'clock 10 Kts, 501"
+4. [Pilot -> Instructor]: "I will offset Left/Right"

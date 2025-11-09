@@ -1,0 +1,22 @@
+# AFTER PROPELLOR STOPS
+
+## CHECKS
+1. Battery master - OFF (SFD remains ON)
+2. Emergency battery - OFF (SFD goes OFF)
+3. Canopy - OPEN
+4. Controls - LOCKED (move rudders to lock)
+5. Harness - Unstrap, loosen, secure on hooks/slots, bandolier loop on canopy breaker
+6. RMM - REMOVE (open door, wait for handle to pop)
+7. MRS door - CLOSED
+8. Propeller - Left in X position __
+
+## NOTES
+- Confirm railings are clear before battery master OFF.
+- Do not force RMM by pushing the door; wait for handle to pop.
+- Externals to be carried out after sortie.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+1. [Pilot -> Instructor]: "Please confirm railings are clear"

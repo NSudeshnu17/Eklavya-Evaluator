@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+chromadb
+requests
+pydantic
+ollama
+fuzzywuzzy
+fitz
+langchain
+python-docx
+PyMuPDF
+python-multipart

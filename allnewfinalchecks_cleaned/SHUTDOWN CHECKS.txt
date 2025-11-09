@@ -1,0 +1,31 @@
+# SHUTDOWN CHECKS
+
+## CHECKS
+1. Parking brake - Drill carried out
+2. Throttle - IDLE
+3. Timer - TIME OUT for 1 min
+4. Parking brake - ON (Brake LH/RH caption ON)
+5. NLG steer - Caption OFF
+6. ITT - Stable for 1 min
+7. Oxygen supply lever - OFF, confirm
+8. ECS - Heat OFF, Fan AUTO, COOL OFF
+9. External lights - NAV lights OFF
+10. Fuel pumps - ARM
+11. GEN master - OFF
+12. Avionics master - BAT OFF, GENE OFF
+13. Throttle - OFF
+14. Start clock - ON
+15. Monitor NG and ITT - NG to 0%, ITT stable
+16. Fuel - Reset on EID, note Fuel qty __
+
+## NOTES
+- Follow marshaller’s instructions and stop the aircraft before checks.
+- Throttle to OFF only after 1 min from stopping.
+- Additionally during switch off, pilot must closely monitor ITT. 
+- In case of rapid ITT increase, lift guard and select IGN to OFF.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+None

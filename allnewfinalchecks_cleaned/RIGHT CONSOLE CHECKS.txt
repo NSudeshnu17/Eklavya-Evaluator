@@ -1,0 +1,33 @@
+# RIGHT CONSOLE CHECKS
+
+## CHECKS
+1. BATTERY - ON
+2. GENE - OFF
+3. EMER BAT - ON, caption goes off
+4. STARTER & IGN - AUTO, guarded
+5. FUEL PUMPS - ARM
+6. UW FUEL PUMPS - OFF
+7. External lights - NAV off, STROBE off
+8. Internals Lights - Dim
+9. Emergency Transponder switch - NORM
+10. VHF1/ NAV1 STBY - OFF
+11. ECS - HEAT OFF, FAN AUTO, COOL OFF
+12. OXYGEN - Red lever NORMAL, White lever NORMAL, Green lever OFF
+13. CVFDR test - Press (1001, __ , 1005), green on, no CVR/FDR failure caption, CVFDR serviceable, MDR INOP caption Off.
+14. GEN BUS - All CBs in
+15. Command ejection - Lever inboard
+16. Utility light - Available & stowed properly
+17. Map stowage - Closed
+18. Canopy breaker knife - Secured & stowed properly
+
+## NOTES
+- CVFDR test requires: no CVR/FDR failure caption, CVFDR serviceable, MDR INOP caption Off.
+- GEN BUS: Confirmation also required in rear cockpit.
+- Command ejection: Inboard for dual, Outboard for solo, requires confirmation.
+- Utility light: Requires PI confirmation.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+None

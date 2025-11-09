@@ -1,0 +1,28 @@
+# CHECKS AFTER ENTERING COCKPIT
+
+## CHECKS
+1. BAT MASTER - On, check voltage >23V, reset cautions. Check ‘EDC’ Off- Recycle
+2. In case GPU - BAT MASTER OFF. Connect GPU, check voltage, select BAT MASTER ON
+3. Start Parking - Press toe brake, Brake LH/RH captions ON, PB Off, then PB On. Release toe brakes, Brake LH/RH captions remaining ON (Thumbs up to ground crew to remove chocks)
+4. Strap up - Do not tighten straps 
+5. Seat height - Adjusted
+6. Rudder pedals - Adjusted (keep feet off rudders while adjusting)
+7. Tighten straps - Thigh straps followed by Shoulder straps
+8. Control checks - Full & free movement, moving in correct sense, no fouling or grinding noise (look at aileron movements during control checks)
+9. Control checks complete - Setting up ARCDU
+
+## NOTES
+- Strap up procedure must follow sequence: Leg Restrainers → PSP → QRF → Thigh straps → Shoulder straps.
+- During rudder pedal adjustment, feet must be kept off rudders.
+- Ground crew should be signaled with thumbs up after toe brakes check (for chock removal).
+- With weight on the seat, adjust seat from UP to DOWN only. In case you have to move upward, get off the seat first.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+1. [Cadet -> Instructor]: "How do you read me?"
+2. [Instructor -> Cadet]: "Reading you strength 5."
+3. [Cadet -> Instructor]: "Reading you strength 5, my strap up complete, Leg restrainers connected, QRF 'T' bar closed, PSP bandolier connected, chin strap secured, mirrors adjusted, carrying out control checks, please mind your hands & legs."
+4. [Cadet -> Instructor]: "Controls full & free movement, moving in correct sense, no fouling or grinding noise, please confirm."
+5. [Cadet -> Instructor]: "Control checks complete. Setting up ARCDU."

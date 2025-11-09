@@ -1,0 +1,23 @@
+# ARCDU SETUP
+
+## CHECKS
+1. ARCDU - Set to NORM
+2. Brightness - Max
+3. IC Volume - Max
+4. Cold mic light - Off
+5. VHF1 - Selected, highlighted, 118.3, Ch-19, vol-max
+6. VHF2 - 122.7 (Ch-1) for North / 119.2 (Ch-2) for South, vol-min
+7. UHF - 261.3 (Ch-01), vol-min
+8. Fit ID - Set
+9. TACAN - Set to 13Y A/G mode
+10. NAV2 - ILS2, 110.7 (CH-2), vol-min
+11. NAV1 - VOR1, 117.9 (CH-1), vol-min
+
+## NOTES
+- None
+
+## CAUTIONS
+- None
+
+## CONVERSATION
+1. [Pilot -> Instructor]: "ARCDU setup complete, carrying out left-to-right checks, Please monitor in rear cockpit."

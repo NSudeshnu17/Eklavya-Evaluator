@@ -1,0 +1,40 @@
+# LEFT CONSOLE CHECKS
+
+## CHECKS
+1. Firewall shut-off handle - Not pulled, Thread Not Broken
+2. Emergency headset - Available & stored, Please Confirm Sir
+3. Battery bus - All CBs in, Please confirm in rear cockpit Sir
+4. Checklist container - Closed
+5. Lamp - Lamps press, undercarriage panel all lights on, master warning and caution lights on, audio on, serviceable, Please check in rear cockpit
+6. AOA indexer test - LOW, indexer green doughnut. HIGH, indexer red chevron, stall warning audio on, indexer serviceable, Please confirm Sir
+7. Emergency battery test - Press (count 1001,1002 __ 1005) green on for more than 5 sec. Battery charged more than 50%
+8. Throttle - Checking full & free movement of throttle, Please Check synchronisation. Throttle OFF, Throttle IDLE (PUMPS on, FUEL PX caption off), Throttle MAX, Throttle IDLE, Throttle OFF (FUEL PX caption on, reset caution, PUMPS off). Instructor also checks throttle.
+9. FLAPS - UP
+10. Emergency FCU - OFF & guarded, thread unbroken
+11. TRIM INTERRUPT - NORM & guarded, thread unbroken
+12. ANTI ICE - PROBES OFF, PROP BLADES OFF
+13. LDG LIGHT - OFF
+14. AVIONICS MASTER - BAT and GEN OFF
+15. TRIM indicators - Condition sat, trim functioning (check), all set for take-off (in green region)
+
+## NOTES
+- Cadet must verbally request confirmation from Instructor at following steps:
+  * Emergency headset check
+  * Battery bus check
+  * Lamp check
+  * AOA indexer test
+  * Throttle synchronisation check
+- Throttle sequence includes OFF → IDLE (PUMPS on) → MAX → IDLE → OFF (PUMPS off). Instructor also checks synchronisation.
+- AOA indexer involves both visual indications and stall warning audio confirmation.
+- Emergency battery test requires holding for at least 5 seconds (count 1001–1005).
+
+## CAUTIONS
+- Ensure throttle movements are free and synchronised between cockpits.
+- Verify trim indicators are set in green region before take-off.
+
+## CONVERSATION
+1. [Cadet -> Instructor]: "Please Confirm Sir"
+2. [Cadet -> Instructor]: "Please confirm in rear cockpit Sir"
+3. [Cadet -> Instructor]: "Please check in rear cockpit"
+4. [Cadet -> Instructor]: "Please confirm Sir"
+5. [Cadet -> Instructor]: "Please Check your Throttle Sir"

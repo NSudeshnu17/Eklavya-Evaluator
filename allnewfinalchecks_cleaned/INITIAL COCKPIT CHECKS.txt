@@ -1,0 +1,28 @@
+# INITIAL COCKPIT CHECKS
+
+## CHECKS
+1. Seat firing handle - Safety pin in seat
+2. Throttle - Off
+3. Undercarriage - Lever down
+4. Flight controls - Unlocked
+5. Parking Brakes - On
+6. Battery - Off
+7. Starter / Ign - Auto, guarded
+8. Loose articles - None
+9. Emergency headset - Available & stored
+10. Brake hydraulic fluid - Between red bands
+11. Canopy - Condition, clean
+12. RMM - Inserted
+13. MDS - Door closed (Right thigh strap back on the holder)
+14. Command Ejection lever - INBOARD
+
+## NOTES
+- RMM requires battery to be OFF before inserting.
+- Command Ejection lever must be kept OUTBOARD for SOLO.
+- Checks 12–14 were originally part of Rear Cockpit.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+None

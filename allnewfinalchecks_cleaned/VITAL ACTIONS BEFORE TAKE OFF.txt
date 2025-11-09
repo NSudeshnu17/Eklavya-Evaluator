@@ -1,0 +1,38 @@
+# VITAL ACTIONS BEFORE TAKE OFF
+
+## CHECKS
+1. Trim - Set for take-off, all in green
+2. Airbrake - In, caption OFF
+3. Altimeter - Set to AF elevation, correction __ in PFD/SFD (<2000)
+4. Anti-ice - PROBES ON, caption OFF
+5. Fuel - Contents __ sufficient, imbalance within limits
+6. Flaps - T/O, indicated TO
+7. ECS - COOL AUTO, FAN AUTO, HEAT OFF
+8. Instruments - Erect, PFD & SFD synchronised, no failure flags, standby compass aligned, NG >52% stable (throttle idle), oil temp ≥55 °C, battery charging (~15 A)
+9. Oxygen - Caption OFF, FO2/RO2 blinking, connections secure, flow satisfactory
+10. Harness - Locked & tight, QRF T-bar closed, PSP bandolier connected, chin strap secure, leg restrainers connected
+11. Command ejection - Lever INBOARD
+12. Canopy - Closed & locked, lever forward, lock stop engaged, caption OFF
+13. Controls - Carrying out control checks, full & free movement, moving in correct sense, no fouling or grinding noise
+14. Seat firing handle - Pins out and stowed,my seat live
+
+## NOTES
+- Oxygen, Harness, Command Ejection, Controls, and Seat Firing Handle checks require Instructor confirmation.
+- Controls check must be done with caution: “Please mind your hands and legs.”
+- Seat firing handle confirmation must be called out between both pilots:  
+  - Front Pilot: "My pin out and stowed, my seat live. Please confirm yours."  
+  - Rear Pilot: "My pin out and stowed, my seat live."  
+  - Front Pilot: "Both seats live."
+
+## CAUTIONS
+None
+
+## CONVERSATION
+1. [Pilot -> Instructor]: "Oxygen caption OFF, FO2/RO2 blinking, connections secure, flow satisfactory. Please confirm sir."
+2. [Pilot -> Instructor]: "Harness locked and tight, QRF T-bar closed, PSP bandolier connected, chin strap secure, leg restrainers connected. Please confirm."
+3. [Pilot -> Instructor]: "Command ejection lever INBOARD. Please confirm sir."
+4. [Pilot -> Instructor]: "Carrying out control checks, please mind your hands and legs."
+5. [Pilot -> Instructor]: "Controls full & free movement, correct sense, no fouling or grinding noise. Please confirm sir."
+6. [Front Pilot -> Rear Pilot]: "My pin out and stowed, my seat live. Please confirm yours."
+7. [Rear Pilot -> Front Pilot]: "My pin out and stowed, my seat live."
+8. [Front Pilot -> Rear Pilot]: "Both seats live."

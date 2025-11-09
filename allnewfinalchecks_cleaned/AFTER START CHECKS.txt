@@ -1,0 +1,39 @@
+# AFTER START CHECKS
+
+## CHECKS
+1. GEN - ON, voltage increasing, battery charging, caption off
+2. AVIONICS - BAT ON, GEN ON
+3. MASTER ECS - COOL AUTO, flow satisfactory
+4. Oxygen supply lever - ON, please confirm. FO2 and RO2 blinking
+5. FLAPS - flaps to T/O position, to LDG position
+6. FLAPS - 
+7. AIRBRAKE - Out, indicated out
+8. AIRBRAKE - In, indicated in
+9. FLAPS - Indicated LDG
+10. FLAPS - TO, indicated TO
+11. ARCDU - Setup complete, no failure flags, VOR coding correct
+12. GPS - Setup complete
+13. SFD - No failure flags
+14. PFD - BRT as required, EID reversionary mode serviceable, Check TQ and Fuel matching, SPEED to NONE, G-RESET, HDG to MAGNETIC, NAV source to GPS1, HSI to MAP mode, Single pointer to VOR1, REF/CYC to RTE+APT, HDG BUG to RW in use, Double pointer to TACAN, Range to 10 miles, QNH __ , Alt Alert to 1100 ft
+15. EID - No red/Amber indications except PROBES caption, NG >52% & stable
+16. VHF1 STBY - ON, 122.7 for North / 119.2 for South, SBY CTRL on ARCDU, then OFF
+17. NAV1 STBY - ON, 117.9, SBY CTRL correct, then OFF
+
+## NOTES
+- MASTER ECS: Instructor to confirm satisfactory flow.
+- Oxygen: Instructor to confirm FO2 and RO2 blinking; oxygen may already be ON.
+- GPS setup sequence:  
+  ENTER > ENTER > FLIGHT PLAN > 2nd page > ACTIVATE CURSOR >  
+  LFA 2022 > MENU > ACTIVATE FLIGHT PLAN > ENTER >  
+  ACTIVATE CURSOR > ROTATE OUTER KNOB TO DNG > PRESS D >  
+  ENTER > ENTER
+- EID: If not stable, recheck again at line-up point.
+- No "T" inscription next to hdg)
+- Range is to be 2.5 miles for Circuit sorties
+
+## CAUTIONS
+None
+
+## CONVERSATION
+1. [Pilot -> Instructor]: "Master ECS cool auto, please confirm satisfactory flow."
+2. [Pilot -> Instructor]: "Oxygen supply lever ON, please confirm FO2 and RO2 blinking."

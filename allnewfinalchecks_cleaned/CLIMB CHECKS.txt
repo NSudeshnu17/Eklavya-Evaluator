@@ -1,0 +1,27 @@
+# CLIMB CHECKS
+
+## CHECKS
+1. Target altitude - Set for IF Sorties/IMC
+2. EID - All green
+3. Fuel contents - Sufficient, imbalance within limits
+4. Point of orientation - ____
+5. Point of reference - ____
+6. Climb path - Ahead and above clear
+7. Speed - Checked
+8. Throttle - Open full smoothly
+9. Attitude - Raise to 9–10°
+
+## NOTES
+- Target altitude must be set appropriately for Instrument Flight (IF) Sorties or IMC conditions.
+- Ensure both point of orientation and point of reference are identified and confirmed.
+- Throttle opening and attitude raise must be performed simultaneously for stable climb.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+None
+
+
+
+CLIMB CHECKS  Target altitude - Set for IF Sorties/IMC  EID - All green Fuel contents - Sufficient, imbalance within limits Point of orientation Point of reference Climb path - Ahead and above clear Speed - Checked Throttle - Open full smoothly Attitude - Raise to 9–10°

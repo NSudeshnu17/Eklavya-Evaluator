@@ -1,0 +1,20 @@
+# CENTRAL PEDESTAL
+
+## CHECKS
+1. INER SEP handle - Not pulled, caption off
+2. Air distribution lever - Set to intermediate position
+
+## NOTES
+- After Air Distribution Lever check, pilot must call out: "My left-to-right checks are complete, please confirm in rear cockpit."
+- Permission for start must be taken from ATC (Ground) before proceeding.
+- ONH must be set on SFD and pilot must confirm rallings are clear.
+
+## CAUTIONS
+None
+
+## CONVERSATION
+1. [Pilot -> Rear Cockpit]: "My left-to-right checks are complete, please confirm in rear cockpit."
+2. [Pilot -> ATC]: "Academy 501 Start North/South."
+3. [ATC (CH19) -> Pilot]: "501 Academy, startup approved 10L, 1015."
+4. [Pilot -> ATC]: "10L, 1015, 501 with __ for ex-1, in P-136."
+5. [Pilot -> Instructor]: "Sir, please confirm rallings are clear."

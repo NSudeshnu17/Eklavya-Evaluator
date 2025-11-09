@@ -1,0 +1,36 @@
+# START UP CHECKS
+
+## CHECKS
+1. Canopy - Closed & locked, lever forward, lock stop engaged, caption off
+2. Parking brakes - On, BRAKE LH RH caption on
+3. DC VOLT - __V (>23V)
+4. ITT -  less than 200 (150 for solos)
+5. Propeller area - Clear
+6. Ground crew signal- rotate finger clockwise
+7. STARTER - Guard off, on the count of 3,2,1 STARTER Auto On/Off (flick switch for 1 sec). STARTER & PUMP captions ON (right side of EID)
+8. Oil pressure - Rising, "IGN" caption ON
+9. NG > 12% - Throttle idle, one catch pressed, right hand back to stick
+10. ITT rising - 200, 300, 400, 500, (no indication from ground crew), 600, 700, max ITT __ & dropping  
+   - Throttle OFF if ITT reaches 790 °C (solo) or 850 °C (dual)
+11. Throttle grip - Normal, NG above 52% & stable, propeller unfeathers, TQ reducing, NP rising (call out every +100 rpm)
+12. NP stabilising - __. STARTER, PUMP & IGN captions OFF
+13. Engine parameters - TQ __, ITT __, NG __, NP __, Oil Temp __, Oil Px __, Hydr Ox __, DC Volt __
+14. Start up - Complete, Starter guard ON
+
+## NOTES
+- ITT must be monitored carefully during start. Abort start if ITT exceeds 790 °C (solo) or 850 °C (dual).
+- Propeller area must be clear before engaging STARTER.
+- NG must exceed 12% before throttle is advanced to idle.
+- During NP stabilising RPM must be 800–1100 rpm
+
+## CAUTIONS
+None
+
+## CONVERSATION
+1. [Pilot -> Ground Crew]: (Rotates index finger clockwise to signal start permission)
+2. [Pilot -> Self]: "Starter guard off, 3,2,1… Starter auto ON."
+3. [Pilot -> Ground Crew]: (Monitor for any signal during ITT rise)
+4. [Pilot -> Instructor]: "NG above 52% and stable, propeller unleathering, NP rising."
+5. [Pilot -> Instructor]: "NP stabilising at __ rpm. All captions off."
+6. [Pilot -> Instructor]: "TQ __, ITT __, NG __, NP __, Oil Temp __, Oil Px __, Hydr Ox __, DC Volt __. All green."
+7. [Pilot -> Instructor]: "Start up complete, Starter guard on."

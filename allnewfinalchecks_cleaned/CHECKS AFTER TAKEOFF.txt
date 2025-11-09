@@ -1,0 +1,21 @@
+# CHECKS AFTER TAKEOFF
+
+## CHECKS
+1. Brakes - Press, heels on floor
+2. Airbrakes - In, caption OFF
+3. Undercarriage - Up, 3 Reds, 2 Reds, all OFF
+4. Speed - >110 KIAS
+5. Flaps - Up, indicated UP
+6. ASI - Dynamic arc in green
+7. EID - All green
+
+## NOTES
+- After takeoff, ensure and call out: "Safety airborne, wings level, correct climbing attitude."
+- Undercarriage indication sequence: 3 Reds → 2 Reds → All off.
+- Remember it as BAUSFAE
+
+## CAUTIONS
+None
+
+## CONVERSATION
+None

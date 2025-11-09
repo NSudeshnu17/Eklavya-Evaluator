@@ -1,0 +1,29 @@
+# FINAL CHECKS
+
+## CHECKS
+1. Alignment - Correct
+2. Heading - For numerals
+3. Perspective - Correct
+4. Speed - Check reducing trend
+5. ROD - Check within limits
+6. Landing gear - 3 greens confirmed
+7. Flaps - Full flaps confirmed
+
+## NOTES
+- Re-check 3 greens, full flaps and give RT call as follows.
+
+## CAUTIONS
+- AT 100 FT:
+  - Check speed (90-100 kts) and Torque within limits, Call out “Within Landing Criteria”
+  - Flare out, flying parallel, nose straight, no drift, close throttle
+- LANDING RUN CHECKS:
+  - <70 kts or approaching middle marker (whichever comes earlier), call out: “<70 Kts Feet On Rudder Pedals, Please Confirm”
+  - Brake commensurate to runway length to achieve:
+    - Speed off the clock at 3 to go marker
+    - Fast taxy speed by 2 marker
+    - Correct taxy speed by 1 marker
+
+## CONVERSATION
+1. [Pilot -> ATC]: "501 Finals, 3 Greens, Full Flaps, Full Stop"
+2. [ATC -> Pilot]: "501 Cleared To Land"
+3. [Pilot -> ATC]: "Cleared To Land, 501"

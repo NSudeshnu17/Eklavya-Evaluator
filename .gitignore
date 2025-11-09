@@ -1,0 +1,26 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Local tools
+.claude/
+
+# Vector DB / caches
+chroma_db/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Env
+.env
+.env.*
+!.env.example
+"@ | Out-File -Encoding utf8 .gitignore
