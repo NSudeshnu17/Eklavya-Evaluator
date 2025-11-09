@@ -24,3 +24,7 @@ Thumbs.db
 .env.*
 !.env.example
 "@ | Out-File -Encoding utf8 .gitignore
+
+# Windows reserved name
+/nul
+
